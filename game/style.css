@@ -1,0 +1,33 @@
+/* STARFORGE SALVAGE — style.css: the page around the canvas. The game itself is drawn on canvas. */
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #070512;
+}
+.stage {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#game {
+  display: block;
+  background: #070512;
+  cursor: crosshair;
+  touch-action: none;
+  box-shadow: 0 0 60px rgba(57, 230, 255, 0.12);
+}
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.noscript {
+  color: #ffffff;
+  font-family: sans-serif;
+  text-align: center;
+}
